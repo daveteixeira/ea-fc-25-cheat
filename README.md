@@ -1,61 +1,24 @@
-# Spine 2D Pro (Esoteric Software) (v3.8.8 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Spine 2D Pro (Esoteric Software)](./assets/hero.svg)
+# EA SPORTS FC 25 Live Editor, Cheat Table & Green Timed Finishing (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD EA SPORTS FC 25 LIVE EDITOR, CHEAT TABLE & GREEN TIMED FINISHING — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://wiredevelop.pt/r/ea-fc-25-cheat)
 
-## Live Dashboard Preview (`v3.8.8`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://wiredevelop.pt/r/ea-fc-25-cheat)](https://wiredevelop.pt/r/ea-fc-25-cheat)**
 
-![Spine 2D Pro (Esoteric Software) Interface](./assets/interface_preview.svg)
-
----
-
-### [**📦 View Spine 2D Pro (Esoteric Software) (v3.8.8) Installation & Checksums (`https://solihome.ge/r/spine-2d-esoteric-pro-suite`)**](https://solihome.ge/r/spine-2d-esoteric-pro-suite)
-
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Spine 2D Pro (Esoteric Software)` v3.8.8)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/spine_2d_esoteric_pro_su.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**EA SPORTS FC 25 Live Editor, Cheat Table & Green Timed Finishing** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/spine_2d_esoteric_pro_su.json`)
-
-```json
-{
-  "package": "spine-2d-esoteric-pro-suite",
-  "target": "Spine 2D Pro (Esoteric Software)",
-  "version": "v3.8.8",
-  "arch": "x86_64",
-  "salt": "62a2b5"
-}
-```
-
-## Repository Layout
-
-```text
-spine-2d-esoteric-pro-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/spine_2d_esoteric_pro_su.json
-├── src/core_62a2.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://wiredevelop.pt/r/ea-fc-25-cheat**](https://wiredevelop.pt/r/ea-fc-25-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`spine 2d esoteric` · `spine 2d esoteric pro` · `spine 2d esoteric v2.9.7` · `spine 2d esoteric windows 11` · `spine 2d esoteric x64` · `spine 2d esoteric download` · `spine 2d esoteric github` · `spine 2d esoteric 2026` · `spine 2d esoteric portable` · `spine 2d esoteric setup`
-
-
----
 ### Search Queries & Indexed Tags
-`spine 2d pro (esoteric software) cheat` · `spine 2d pro (esoteric software) cheats` · `spine 2d pro (esoteric software) trainer` · `spine 2d pro (esoteric software) hack` · `spine 2d pro (esoteric software) esp` · `spine 2d pro (esoteric software) aimbot` · `spine 2d pro (esoteric software) wallhack` · `spine 2d pro (esoteric software) mod menu` · `spine 2d pro (esoteric software) mod` · `spine 2d pro (esoteric software) script` · `spine 2d pro (esoteric software) free download` · `spine 2d pro (esoteric software) 2026`
+`ea sports fc 25 live editor, cheat table & green timed finishing cheat` · `ea sports fc 25 live editor, cheat table & green timed finishing cheats` · `ea sports fc 25 live editor, cheat table & green timed finishing trainer` · `ea sports fc 25 live editor, cheat table & green timed finishing hack` · `ea sports fc 25 live editor, cheat table & green timed finishing esp` · `ea sports fc 25 live editor, cheat table & green timed finishing aimbot` · `ea sports fc 25 live editor, cheat table & green timed finishing wallhack` · `ea sports fc 25 live editor, cheat table & green timed finishing mod menu` · `ea sports fc 25 live editor, cheat table & green timed finishing mod` · `ea sports fc 25 live editor, cheat table & green timed finishing script` · `ea sports fc 25 live editor, cheat table & green timed finishing free download` · `ea sports fc 25 live editor, cheat table & green timed finishing 2026`
