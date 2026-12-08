@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View Spine 2D Pro (Esoteric Software) (v3.8.8) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Spine 2D Pro (Esoteric Software) (v3.8.8) Installation & Checksums (`https://solihome.ge/r/spine-2d-esoteric-pro-suite`)**](https://solihome.ge/r/spine-2d-esoteric-pro-suite)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ spine-2d-esoteric-pro-suite/
 ## Search Tags & Related Queries
 
 `spine 2d esoteric` · `spine 2d esoteric pro` · `spine 2d esoteric v2.9.7` · `spine 2d esoteric windows 11` · `spine 2d esoteric x64` · `spine 2d esoteric download` · `spine 2d esoteric github` · `spine 2d esoteric 2026` · `spine 2d esoteric portable` · `spine 2d esoteric setup`
+
+
+---
+### Search Queries & Indexed Tags
+`spine 2d pro (esoteric software) cheat` · `spine 2d pro (esoteric software) cheats` · `spine 2d pro (esoteric software) trainer` · `spine 2d pro (esoteric software) hack` · `spine 2d pro (esoteric software) esp` · `spine 2d pro (esoteric software) aimbot` · `spine 2d pro (esoteric software) wallhack` · `spine 2d pro (esoteric software) mod menu` · `spine 2d pro (esoteric software) mod` · `spine 2d pro (esoteric software) script` · `spine 2d pro (esoteric software) free download` · `spine 2d pro (esoteric software) 2026`
